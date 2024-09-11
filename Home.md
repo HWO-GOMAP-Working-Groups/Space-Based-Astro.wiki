@@ -10,11 +10,17 @@ Meeting materials and notes are posted on the [Meetings](https://github.com/HWO-
 ## Team
 
 Co-Chairs:
-* TBD
-* TBD
+* Tiffany Kataria
+* Rob Petre
+* Emma Louden (Deputy Chair)
 
-Steering Committee:
-* TBD
+Steering Committee
+* Eleonora Alei 
+* Lia Corrales
+* Erika Hamden 
+* Ana Inés Gómez de Castro 
+* Takahiro Sumi 
+
 
 ## Sub-Groups
 The Space-based Astronomy in the 2030s/2040s WG has no SGs at this time.
